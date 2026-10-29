@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  Estudiante de Tecnología en Desarrollo de Software — Tecnológico Comfenalc, Cartagena, Colombia
+  Estudiante de Tecnología en Desarrollo de Software — Tecnológico Comfenalco, Cartagena, Colombia
 </p>
 
 ---
@@ -36,6 +36,7 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j"/>
   <img src="https://img.shields.io/badge/H2-1F4E79?style=for-the-badge&logoColor=white" alt="H2"/>
 </p>
